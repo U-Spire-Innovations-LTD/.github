@@ -37,7 +37,7 @@ Our measure is simple: **multiply your productivity**, and make everyday work mo
 
 ## Our first app: Gadget Shop
 
-**Five problems every gadget shop knows. One app that solves them.** Swaps that lose money, stolen phones, unpaid instalments, paper books and fake transfer alerts.
+**Six problems every gadget shop knows. One app that solves them.** Swaps that lose money, stolen phones, unpaid instalments, paper books, fake transfer alerts and customers nobody can trace.
 
 <a href="https://u-spireinnovations.com/gadget-shop/">
   <picture>
@@ -48,6 +48,7 @@ Our measure is simple: **multiply your productivity**, and make everyday work mo
 
 <sub>A real screen from the app, with sample records.</sub>
 
+- **New: the phone book.** Every customer, dealer and supplier in one place, with their receipts, their devices and their whole story. Write to them on WhatsApp from the same page.
 - **Made for every screen.** It works on your phone, tablet and laptop.
 - **Made yours.** Add your logo and pick one of five colour themes, in light or dark.
 - **Where it is now.** Fully developed, and currently in internal team testing.
